@@ -6,7 +6,20 @@
     "url": "https://github.com/Morouna1/SaudiVatPro",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
+  "icons": [
+    {
+      "src": "https://saudivatpro.com/favicon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://saudivatpro.com/api/mcp"
+    }
+  ],
   "packages": [
     {
       "registryType": "npm",
